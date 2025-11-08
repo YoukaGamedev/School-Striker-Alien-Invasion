@@ -1,0 +1,20 @@
+[gd_scene load_steps=6 format=3 uid="uid://srug15sg1pi8"]
+
+[ext_resource type="Script" path="res://game.gd" id="1_m7udd"]
+[ext_resource type="PackedScene" uid="uid://ctgumjaytuoch" path="res://level/level.tscn" id="2_ns5tc"]
+[ext_resource type="PackedScene" uid="uid://bqaye0phjhibk" path="res://PauseMenu.tscn" id="2_v64a6"]
+[ext_resource type="PackedScene" uid="uid://vh7pmputa7r3" path="res://player/player.tscn" id="3_tcsok"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ono3h"]
+
+[node name="Game" type="Node2D"]
+material = SubResource("ShaderMaterial_ono3h")
+script = ExtResource("1_m7udd")
+
+[node name="Level" parent="." instance=ExtResource("2_ns5tc")]
+
+[node name="Player" parent="." instance=ExtResource("3_tcsok")]
+
+[node name="UserInterface" type="CanvasLayer" parent="."]
+
+[node name="PauseMenu" parent="UserInterface" instance=ExtResource("2_v64a6")]

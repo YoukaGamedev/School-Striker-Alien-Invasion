@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://cp2gxb74hvx2s"]
+
+[ext_resource type="PackedScene" uid="uid://dtl3sojkdrod1" path="res://powerup.tscn" id="1_fk4pg"]
+[ext_resource type="Script" path="res://double_blast.gd" id="2_ab61t"]
+[ext_resource type="Texture2D" uid="uid://i65jrky5155a" path="res://AMMO-20241102T095728Z-001/AMMO/tembakan roket.png" id="2_exfwx"]
+
+[node name="powerup" instance=ExtResource("1_fk4pg")]
+script = ExtResource("2_ab61t")
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(52.5382, 36.125)
+scale = Vector2(0.0770295, 0.0798611)
+texture = ExtResource("2_exfwx")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." index="1"]
+position = Vector2(53, 70.375)
+scale = Vector2(0.0789457, 0.0840278)
+texture = ExtResource("2_exfwx")
+
+[node name="CollisionShape2D" parent="." index="2"]
+position = Vector2(52, 47)

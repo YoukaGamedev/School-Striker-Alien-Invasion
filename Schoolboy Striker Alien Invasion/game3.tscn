@@ -1,0 +1,24 @@
+[gd_scene load_steps=12 format=3 uid="uid://cjspn8y2amtp5"]
+
+[ext_resource type="PackedScene" uid="uid://cl5mhia82om5s" path="res://game.tscn" id="1_34nbj"]
+[ext_resource type="Script" path="res://Game3.gd" id="2_th83p"]
+[ext_resource type="PackedScene" uid="uid://b1s2s75d6egxr" path="res://enemy.tscn" id="3_ma171"]
+[ext_resource type="PackedScene" uid="uid://dky1j3pkyado1" path="res://diver_enemy.tscn" id="4_h42x4"]
+[ext_resource type="PackedScene" uid="uid://rik8s2abshan" path="res://ufo.tscn" id="5_railo"]
+[ext_resource type="PackedScene" uid="uid://coouluk563uv" path="res://archer.tscn" id="6_7wqua"]
+[ext_resource type="PackedScene" uid="uid://m6yi5xk8tg28" path="res://knight.tscn" id="7_wet6w"]
+[ext_resource type="PackedScene" uid="uid://dtl3sojkdrod1" path="res://powerup.tscn" id="8_erekq"]
+[ext_resource type="PackedScene" uid="uid://btciv0420be5m" path="res://heart.tscn" id="9_ia42l"]
+[ext_resource type="PackedScene" path="res://double_blast.tscn" id="10_sehx0"]
+[ext_resource type="PackedScene" uid="uid://bjr7q7dof5f8k" path="res://win_scene3.tscn" id="11_rmgvq"]
+
+[node name="Game" instance=ExtResource("1_34nbj")]
+script = ExtResource("2_th83p")
+enemy_scenes = Array[PackedScene]([ExtResource("3_ma171"), ExtResource("4_h42x4"), ExtResource("5_railo"), ExtResource("6_7wqua"), ExtResource("7_wet6w")])
+powerup_scenes = Array[PackedScene]([ExtResource("8_erekq"), ExtResource("9_ia42l"), ExtResource("10_sehx0")])
+
+[node name="WinScene2" parent="UILayer" index="3" instance=ExtResource("11_rmgvq")]
+visible = false
+
+[node name="PowerSpawnerTimer" parent="." index="5"]
+wait_time = 15.0

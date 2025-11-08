@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d2gtnhwiu3p7b"
+path="res://.godot/imported/GAMEPLAY - Copy.mp3-b94655702792087749544e707ce24b88.mp3str"
+
+[deps]
+
+source_file="res://drive-download-20241102T085708Z-001/GAMEPLAY - Copy.mp3"
+dest_files=["res://.godot/imported/GAMEPLAY - Copy.mp3-b94655702792087749544e707ce24b88.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

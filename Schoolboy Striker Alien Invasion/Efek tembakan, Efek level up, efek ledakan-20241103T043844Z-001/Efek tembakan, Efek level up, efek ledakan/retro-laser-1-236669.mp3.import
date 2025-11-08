@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cvq6mi8dq1nv5"
+path="res://.godot/imported/retro-laser-1-236669.mp3-e5b4e05ba883c8044eb0e2c4ab6ce2d8.mp3str"
+
+[deps]
+
+source_file="res://Efek tembakan, Efek level up, efek ledakan-20241103T043844Z-001/Efek tembakan, Efek level up, efek ledakan/retro-laser-1-236669.mp3"
+dest_files=["res://.godot/imported/retro-laser-1-236669.mp3-e5b4e05ba883c8044eb0e2c4ab6ce2d8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

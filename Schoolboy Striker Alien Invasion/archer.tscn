@@ -1,0 +1,545 @@
+[gd_scene load_steps=126 format=3 uid="uid://coouluk563uv"]
+
+[ext_resource type="PackedScene" uid="uid://b1s2s75d6egxr" path="res://enemy.tscn" id="1_8cj4m"]
+[ext_resource type="Script" path="res://archer.gd" id="2_b754y"]
+[ext_resource type="Texture2D" uid="uid://bqmnye0irqhnt" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/000.png" id="3_rsroh"]
+[ext_resource type="Texture2D" uid="uid://cijx0mp6e824l" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/001.png" id="4_0vy2r"]
+[ext_resource type="Texture2D" uid="uid://bdrfgoy56eo2q" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/002.png" id="5_4g6ql"]
+[ext_resource type="Texture2D" uid="uid://bh6kdrgnn6w1" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/002.png" id="5_tq4xu"]
+[ext_resource type="Texture2D" uid="uid://bvats232fqklp" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/003.png" id="6_67ny0"]
+[ext_resource type="Texture2D" uid="uid://ccwi421fr5ymd" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/003.png" id="6_dv5me"]
+[ext_resource type="Texture2D" uid="uid://bmbhp2isknygf" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/004.png" id="7_71ohe"]
+[ext_resource type="Texture2D" uid="uid://dc7myuflkvnsb" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/004.png" id="7_oxj28"]
+[ext_resource type="Texture2D" uid="uid://yrrp2cdc1uhv" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/005.png" id="8_1fjrl"]
+[ext_resource type="Texture2D" uid="uid://1jsg7roxirlm" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/005.png" id="8_mrlhi"]
+[ext_resource type="Texture2D" uid="uid://dlfa5rp830lvg" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/006.png" id="9_p60jo"]
+[ext_resource type="Texture2D" uid="uid://den8hkmnc5qtf" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/006.png" id="9_up0rn"]
+[ext_resource type="Texture2D" uid="uid://cx84ris7dv7wj" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/007.png" id="10_hd2lg"]
+[ext_resource type="Texture2D" uid="uid://ce7q433ogjuta" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/007.png" id="10_r55r1"]
+[ext_resource type="Texture2D" uid="uid://hhpyw017rtqg" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/008.png" id="11_0mg0j"]
+[ext_resource type="Texture2D" uid="uid://bcbgrd357rpln" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/008.png" id="11_crj6v"]
+[ext_resource type="Texture2D" uid="uid://bi78l47whjr7s" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/009.png" id="12_tvcx5"]
+[ext_resource type="Texture2D" uid="uid://b2k8eu6m7a7c7" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/009.png" id="12_u5ssh"]
+[ext_resource type="Texture2D" uid="uid://b5f47ndxuu4u3" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/010.png" id="13_b688a"]
+[ext_resource type="Texture2D" uid="uid://crnrbvy8vwl0x" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/010.png" id="13_vruvb"]
+[ext_resource type="Texture2D" uid="uid://drjsomjcw6yeu" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/011.png" id="14_0wewk"]
+[ext_resource type="Texture2D" uid="uid://cj6nmcxn1e1pw" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/011.png" id="14_8eycb"]
+[ext_resource type="Texture2D" uid="uid://vnmwputxcstr" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/012.png" id="15_m7m7y"]
+[ext_resource type="Texture2D" uid="uid://ryrus578saw" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/012.png" id="15_qjyni"]
+[ext_resource type="Texture2D" uid="uid://bjpnb4agohcqo" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/013.png" id="16_41thl"]
+[ext_resource type="Texture2D" uid="uid://dpwmdrvrrrogk" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/013.png" id="16_ff1cb"]
+[ext_resource type="Texture2D" uid="uid://cqms3t7qphxtc" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/014.png" id="17_7a8qt"]
+[ext_resource type="Texture2D" uid="uid://c2ld2jafjr5jw" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/014.png" id="17_lxd74"]
+[ext_resource type="Texture2D" uid="uid://cldj1v3qa7iss" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/015.png" id="18_4clns"]
+[ext_resource type="Texture2D" uid="uid://b4apie5342nr8" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/015.png" id="18_ufhc5"]
+[ext_resource type="Texture2D" uid="uid://tjq3wclhfb34" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/016.png" id="19_clbyd"]
+[ext_resource type="Texture2D" uid="uid://bqs1sv0r1x1j" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/016.png" id="19_ponnh"]
+[ext_resource type="Texture2D" uid="uid://c7yjtyqvrj6l1" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/017.png" id="20_n4t74"]
+[ext_resource type="Texture2D" uid="uid://cxw0wdn823gbv" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/017.png" id="20_tcutj"]
+[ext_resource type="Texture2D" uid="uid://c3fjiblwdbo4o" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/018.png" id="21_3hv0p"]
+[ext_resource type="Texture2D" uid="uid://dxk2uid03n40g" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/018.png" id="21_kh2d6"]
+[ext_resource type="Texture2D" uid="uid://d1p4y3a0lcaj1" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/019.png" id="22_sypp8"]
+[ext_resource type="Texture2D" uid="uid://hsmmke5yfgae" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/019.png" id="22_vdcu6"]
+[ext_resource type="Texture2D" uid="uid://cpqwahw0cyeeq" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/020.png" id="23_qu5ea"]
+[ext_resource type="Texture2D" uid="uid://bo0ilp4kmc41r" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/020.png" id="23_rhjff"]
+[ext_resource type="Texture2D" uid="uid://cpdvqqv5gqwqs" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/021.png" id="24_gysqd"]
+[ext_resource type="Texture2D" uid="uid://bh6b6t005ngw6" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/021.png" id="24_nqbhr"]
+[ext_resource type="Texture2D" uid="uid://cqhgjeqlroqvp" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/022.png" id="25_3ma8x"]
+[ext_resource type="Texture2D" uid="uid://csbliwu6b0gev" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/022.png" id="25_c20to"]
+[ext_resource type="Texture2D" uid="uid://dmwqwvtj0dfmm" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/023.png" id="26_8x4cn"]
+[ext_resource type="Texture2D" uid="uid://dpqghgg566ckf" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/023.png" id="26_54ufk"]
+[ext_resource type="Texture2D" uid="uid://bigu03ybqdw0e" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/024.png" id="27_8pxfj"]
+[ext_resource type="Texture2D" uid="uid://d0ulb5rwo38aj" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/024.png" id="27_m1eet"]
+[ext_resource type="Texture2D" uid="uid://3sbt3il85ro1" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/025.png" id="28_53auv"]
+[ext_resource type="Texture2D" uid="uid://duhpsb7hkkgas" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/025.png" id="28_ix52c"]
+[ext_resource type="Texture2D" uid="uid://nvxo4bpbcmn2" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/026.png" id="29_7v2ss"]
+[ext_resource type="Texture2D" uid="uid://c7idstcntqlb6" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/026.png" id="29_awhck"]
+[ext_resource type="Texture2D" uid="uid://cpinjefb4w6bg" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/027.png" id="30_0myn6"]
+[ext_resource type="Texture2D" uid="uid://g1bgqmouyk2q" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/027.png" id="30_vprb5"]
+[ext_resource type="Texture2D" uid="uid://bq48s1qho56m7" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/028.png" id="31_3by34"]
+[ext_resource type="Texture2D" uid="uid://ca76rgvimlt6o" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/028.png" id="31_xe3wj"]
+[ext_resource type="Texture2D" uid="uid://cwu0mkor75imm" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/029.png" id="32_lah3l"]
+[ext_resource type="Texture2D" uid="uid://bdgwi6f314nfv" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/029.png" id="32_tc1xs"]
+[ext_resource type="Texture2D" uid="uid://ds4rb5nxha6vk" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/030.png" id="33_3uc7w"]
+[ext_resource type="Texture2D" uid="uid://h4u8nmfy8ceq" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/030.png" id="33_nkj3e"]
+[ext_resource type="Texture2D" uid="uid://dtfx2eskqnuvn" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/031.png" id="34_o7smi"]
+[ext_resource type="Texture2D" uid="uid://bhkjrxvinfvyv" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/031.png" id="34_pqm5i"]
+[ext_resource type="Texture2D" uid="uid://co8qvktyrk4g7" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/032.png" id="35_kw6qc"]
+[ext_resource type="Texture2D" uid="uid://d3wlhftm7ymsn" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/032.png" id="35_y8d5k"]
+[ext_resource type="Texture2D" uid="uid://bxbblcbkrj66o" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/033.png" id="36_nmmyl"]
+[ext_resource type="Texture2D" uid="uid://dyt8vtunhgley" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/033.png" id="36_p8y0p"]
+[ext_resource type="Texture2D" uid="uid://rsubdxosaylc" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/034.png" id="37_1kasg"]
+[ext_resource type="Texture2D" uid="uid://dg3veguriqb7d" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/034.png" id="37_1uppa"]
+[ext_resource type="Texture2D" uid="uid://1hnp8my3s88s" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/035.png" id="38_e58yv"]
+[ext_resource type="Texture2D" uid="uid://dhahmn25v02go" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/035.png" id="38_ti5mf"]
+[ext_resource type="Texture2D" uid="uid://bsgymhr1bnbyt" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/036.png" id="39_meekd"]
+[ext_resource type="Texture2D" uid="uid://d3r5jl4hqlx02" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/036.png" id="39_vjmlf"]
+[ext_resource type="Texture2D" uid="uid://bk125v2eliw6i" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/037.png" id="40_hv0cx"]
+[ext_resource type="Texture2D" uid="uid://bb3m2ioy7i7eh" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/037.png" id="40_opqjl"]
+[ext_resource type="Texture2D" uid="uid://66m1tnu2fbfw" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/038.png" id="41_s4b03"]
+[ext_resource type="Texture2D" uid="uid://dgvx4avokvols" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/038.png" id="41_t28xt"]
+[ext_resource type="Texture2D" uid="uid://do6g0usvkamhd" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/039.png" id="42_1jxwm"]
+[ext_resource type="Texture2D" uid="uid://beh0800xmql7c" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/039.png" id="42_dw0hc"]
+[ext_resource type="Texture2D" uid="uid://dfa8tjqt7r2ka" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/040.png" id="43_bf2v3"]
+[ext_resource type="Texture2D" uid="uid://c340s6v4qqsga" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/040.png" id="43_m0mrl"]
+[ext_resource type="Texture2D" uid="uid://b8fxink45o5ml" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/041.png" id="44_dwor0"]
+[ext_resource type="Texture2D" uid="uid://c4c08wlaix0sh" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/041.png" id="44_ppyry"]
+[ext_resource type="Texture2D" uid="uid://dv6r16d3aycwq" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/042.png" id="45_p35b7"]
+[ext_resource type="Texture2D" uid="uid://e72qbsctcxsm" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/042.png" id="45_wvwuk"]
+[ext_resource type="Texture2D" uid="uid://d4ljm2y61i53m" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/043.png" id="46_ewokh"]
+[ext_resource type="Texture2D" uid="uid://coomf5ibwcyjl" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/043.png" id="46_vtxr8"]
+[ext_resource type="Texture2D" uid="uid://cpd8yj5rmsjlk" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/044.png" id="47_mgaih"]
+[ext_resource type="Texture2D" uid="uid://ca708mjervk2t" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/044.png" id="47_mqura"]
+[ext_resource type="Texture2D" uid="uid://b44l7652bvsag" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/045.png" id="48_k0lfb"]
+[ext_resource type="Texture2D" uid="uid://j506ndf4vbop" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/045.png" id="48_x0nay"]
+[ext_resource type="Texture2D" uid="uid://3rtshsrpudhm" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/046.png" id="49_fpp1w"]
+[ext_resource type="Texture2D" uid="uid://bhdvldnw1jwp2" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/046.png" id="49_v361d"]
+[ext_resource type="Texture2D" uid="uid://dxhkltjx4ubqn" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/047.png" id="50_08jby"]
+[ext_resource type="Texture2D" uid="uid://bvnehd0jh2i7f" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/047.png" id="50_f7m6u"]
+[ext_resource type="Texture2D" uid="uid://oa1mxgjxnigf" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/048.png" id="51_643bm"]
+[ext_resource type="Texture2D" uid="uid://ccuyvltfel01g" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/048.png" id="51_ldjxp"]
+[ext_resource type="Texture2D" uid="uid://dmqe6krtkp5aa" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/049.png" id="52_5g20o"]
+[ext_resource type="Texture2D" uid="uid://caxdfmsppv023" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/049.png" id="52_s83vf"]
+[ext_resource type="Texture2D" uid="uid://bm7kfxlxg1f1q" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/050.png" id="53_xfow6"]
+[ext_resource type="Texture2D" uid="uid://cnnu34anb003i" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/050.png" id="53_xvlyl"]
+[ext_resource type="Texture2D" uid="uid://b6i65l4wsbyev" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/051.png" id="54_8g17n"]
+[ext_resource type="Texture2D" uid="uid://cjdbqkkrhjncw" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/051.png" id="54_b43hb"]
+[ext_resource type="Texture2D" uid="uid://di517tjoi55ux" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/052.png" id="55_ehdyo"]
+[ext_resource type="Texture2D" uid="uid://cj5xx8i6ay327" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/052.png" id="55_skl4w"]
+[ext_resource type="Texture2D" uid="uid://yu3uupocvtir" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/053.png" id="56_qqp8y"]
+[ext_resource type="Texture2D" uid="uid://b2gegay88i5q0" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/053.png" id="56_txtmr"]
+[ext_resource type="Texture2D" uid="uid://c6nfijiutkq7o" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/054.png" id="57_cbeb6"]
+[ext_resource type="Texture2D" uid="uid://dkm37t4hknfp8" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/054.png" id="57_q2wnv"]
+[ext_resource type="Texture2D" uid="uid://b3pk8xm0jcb03" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/055.png" id="58_52v15"]
+[ext_resource type="Texture2D" uid="uid://bo4x8q042iuh6" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/055.png" id="58_u0gfx"]
+[ext_resource type="Texture2D" uid="uid://nny42lgm7yaf" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/056.png" id="59_11a1e"]
+[ext_resource type="Texture2D" uid="uid://bctaw7c0lh63d" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/056.png" id="59_f2m5b"]
+[ext_resource type="Texture2D" uid="uid://dks7afvecv746" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi terbang cheemel/057.png" id="60_ictbh"]
+[ext_resource type="Texture2D" uid="uid://pmrcfp1iy7ht" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/057.png" id="60_wd76p"]
+[ext_resource type="Texture2D" uid="uid://dj5jrtm7uoe1u" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/058.png" id="61_f3lwy"]
+[ext_resource type="Texture2D" uid="uid://c6iuu17mxyxva" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/059.png" id="62_y8qjy"]
+[ext_resource type="Texture2D" uid="uid://bactyganli14a" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/060.png" id="63_ekcj4"]
+[ext_resource type="Texture2D" uid="uid://cev4t00peu7mp" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/061.png" id="64_yhrms"]
+[ext_resource type="Texture2D" uid="uid://baxo8rckukn1u" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/062.png" id="65_ruraj"]
+[ext_resource type="Texture2D" uid="uid://c0cuhxpjo7a3p" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/animasi datang cheemel/063.png" id="66_x4mwp"]
+[ext_resource type="AudioStream" uid="uid://o5130gjjrtpi" path="res://Efek tembakan, Efek level up, efek ledakan-20241103T043844Z-001/Efek tembakan, Efek level up, efek ledakan/laser-shot-ingame-230500.mp3" id="123_seoft"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_no51t"]
+animations = [{
+"frames": [],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("3_rsroh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0vy2r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4g6ql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_67ny0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_71ohe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1fjrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_p60jo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_hd2lg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0mg0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tvcx5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_b688a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8eycb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_qjyni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_41thl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_lxd74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_4clns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ponnh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_n4t74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_3hv0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_vdcu6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_rhjff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_gysqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_3ma8x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_8x4cn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_8pxfj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ix52c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_7v2ss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_vprb5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_3by34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_tc1xs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_nkj3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_pqm5i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_kw6qc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_nmmyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_1kasg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_e58yv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_vjmlf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_opqjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_t28xt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_1jxwm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_bf2v3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_dwor0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_p35b7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_ewokh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_mqura")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_k0lfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_v361d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_08jby")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_643bm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_s83vf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_xvlyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_8g17n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_skl4w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_qqp8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_cbeb6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_u0gfx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_11a1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_wd76p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_f3lwy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_y8qjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_ekcj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_yhrms")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_ruraj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_x4mwp")
+}],
+"loop": false,
+"name": &"entry",
+"speed": 60.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_tq4xu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dv5me")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_oxj28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mrlhi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_up0rn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_r55r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_crj6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_u5ssh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_vruvb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_0wewk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_m7m7y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ff1cb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_7a8qt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ufhc5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_clbyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_tcutj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_kh2d6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_sypp8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_qu5ea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_nqbhr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_c20to")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_54ufk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_m1eet")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_53auv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_awhck")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_0myn6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_xe3wj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_lah3l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_3uc7w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_o7smi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_y8d5k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_p8y0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_1uppa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ti5mf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_meekd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_hv0cx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_s4b03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_dw0hc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_m0mrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_ppyry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_wvwuk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_vtxr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_mgaih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_x0nay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_fpp1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_f7m6u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ldjxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_5g20o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_xfow6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_b43hb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_ehdyo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_txtmr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_q2wnv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_52v15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_f2m5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_ictbh")
+}],
+"loop": true,
+"name": &"fire",
+"speed": 60.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_40jwr"]
+size = Vector2(1514, 731)
+
+[node name="Archer" instance=ExtResource("1_8cj4m")]
+script = ExtResource("2_b754y")
+hp = 1
+points = 250
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." index="0"]
+position = Vector2(20, 24)
+scale = Vector2(0.145667, 0.145667)
+sprite_frames = SubResource("SpriteFrames_no51t")
+animation = &"fire"
+autoplay = "entry"
+
+[node name="Sprite2D" parent="." index="1"]
+visible = false
+
+[node name="mark" parent="." index="3"]
+position = Vector2(-7, -15)
+
+[node name="EnemyMuzzle" type="Marker2D" parent="." index="4"]
+position = Vector2(-73, -1)
+
+[node name="Timer" type="Timer" parent="." index="5"]
+wait_time = 4.0
+
+[node name="PlayerDetector" type="Area2D" parent="." index="6"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" index="0"]
+position = Vector2(-753, 11.5)
+shape = SubResource("RectangleShape2D_40jwr")
+
+[node name="CollisionShape2D" parent="." index="7"]
+position = Vector2(-4.5, -9)
+
+[node name="shoott" type="AudioStreamPlayer2D" parent="." index="10"]
+stream = ExtResource("123_seoft")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="PlayerDetector" to="." method="_on_player_detector_body_entered"]

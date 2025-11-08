@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://cv470r5qmf8hj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ro21x"]
+bg_color = Color(0, 0.509804, 0.564706, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 6
+
+[sub_resource type="Theme" id="Theme_qqnbd"]
+ProgressBar/styles/background = SubResource("StyleBoxFlat_ro21x")
+
+[node name="StaminaBar" type="ProgressBar"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -568.0
+offset_top = 8.0
+offset_right = -238.0
+offset_bottom = 35.0
+grow_horizontal = 2
+theme = SubResource("Theme_qqnbd")

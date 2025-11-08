@@ -1,0 +1,74 @@
+[gd_scene load_steps=2 format=3 uid="uid://cb6ldjex58b41"]
+
+[sub_resource type="GDScript" id="GDScript_gj8p1"]
+script/source = "extends Control
+@onready var options = $\".\"
+
+
+func _on_customize_character_pressed():
+	get_tree().change_scene_to_file(\"res://menu.tscn\")
+
+
+func _on_control_pressed():
+	get_tree().change_scene_to_file(\"res://menu.tscn\")
+
+
+func _on_back_pressed():
+	options.visible = false
+"
+
+[node name="Options" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+script = SubResource("GDScript_gj8p1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.34902)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = -50.5
+offset_right = 4.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Customize Character" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+text = "Customize Character"
+
+[node name="Control" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Control"
+
+[node name="Back" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Back"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Customize Character" to="." method="_on_customize_character_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Control" to="." method="_on_control_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Back" to="." method="_on_back_pressed"]

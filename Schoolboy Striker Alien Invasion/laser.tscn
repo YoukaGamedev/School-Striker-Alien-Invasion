@@ -1,0 +1,104 @@
+[gd_scene load_steps=19 format=3 uid="uid://7x3jetvdnq2x"]
+
+[ext_resource type="Script" path="res://laser.gd" id="1_3sxyk"]
+[ext_resource type="Texture2D" uid="uid://i65jrky5155a" path="res://AMMO-20241102T095728Z-001/AMMO/tembakan roket.png" id="2_1oal1"]
+[ext_resource type="Texture2D" uid="uid://bugnqriegawm3" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/000.png" id="3_2ykst"]
+[ext_resource type="Texture2D" uid="uid://dyxuvem3pvrn0" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/001.png" id="4_4t2kn"]
+[ext_resource type="Texture2D" uid="uid://cep8maxkuefr3" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/002.png" id="5_t0jb7"]
+[ext_resource type="Texture2D" uid="uid://c31o47usx4s" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/003.png" id="6_aop7k"]
+[ext_resource type="Texture2D" uid="uid://c08uqppo4nmxv" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/004.png" id="7_8srca"]
+[ext_resource type="Texture2D" uid="uid://2u1dbdfjuafl" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/005.png" id="8_wkohn"]
+[ext_resource type="Texture2D" uid="uid://hu511586k6t" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/006.png" id="9_y4gml"]
+[ext_resource type="Texture2D" uid="uid://deip6bs5sns8j" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/007.png" id="10_fptj8"]
+[ext_resource type="Texture2D" uid="uid://edqtst48winb" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/008.png" id="11_bhx34"]
+[ext_resource type="Texture2D" uid="uid://bnfjs5mvdj5qm" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/009.png" id="12_gdlk0"]
+[ext_resource type="Texture2D" uid="uid://dr7spur2s12si" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/010.png" id="13_t2u1p"]
+[ext_resource type="Texture2D" uid="uid://crrl8mrfvtoa3" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/011.png" id="14_i0qv2"]
+[ext_resource type="Texture2D" uid="uid://b6hqpevy2crrn" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/012.png" id="15_j6iya"]
+[ext_resource type="Texture2D" uid="uid://ceq6pnpjd5s5e" path="res://2D ANIMATION-20241102T150724Z-001/2D ANIMATION/bullet mark/013.png" id="16_86ee8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7nygb"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_2ykst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4t2kn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_t0jb7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aop7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8srca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wkohn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_y4gml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fptj8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_bhx34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gdlk0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_t2u1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_i0qv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j6iya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_86ee8")
+}],
+"loop": false,
+"name": &"mark",
+"speed": 60.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1iqdq"]
+size = Vector2(54, 19)
+
+[node name="Laser" type="Area2D"]
+position = Vector2(0, -27)
+collision_layer = 4
+collision_mask = 26
+script = ExtResource("1_3sxyk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1, 9)
+scale = Vector2(0.0363491, 0.0453704)
+texture = ExtResource("2_1oal1")
+
+[node name="mark" type="AnimatedSprite2D" parent="."]
+position = Vector2(18, 22)
+scale = Vector2(0.122222, 0.122222)
+sprite_frames = SubResource("SpriteFrames_7nygb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 7.5)
+shape = SubResource("RectangleShape2D_1iqdq")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+position = Vector2(-16, 9)
+scale = Vector2(0.55, 0.3)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

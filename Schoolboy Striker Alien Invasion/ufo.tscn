@@ -1,0 +1,160 @@
+[gd_scene load_steps=35 format=3 uid="uid://rik8s2abshan"]
+
+[ext_resource type="PackedScene" uid="uid://b1s2s75d6egxr" path="res://enemy.tscn" id="1_qyrwl"]
+[ext_resource type="Texture2D" uid="uid://cmyoaot1pswls" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0001.png" id="2_ww4pr"]
+[ext_resource type="Texture2D" uid="uid://bpx4wseceknw0" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0002.png" id="3_c70wf"]
+[ext_resource type="Texture2D" uid="uid://bxxpm6ouegv32" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0003.png" id="4_0njrr"]
+[ext_resource type="Texture2D" uid="uid://cq5224e8gggwq" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0004.png" id="5_fhxgs"]
+[ext_resource type="Texture2D" uid="uid://dswyarei4bnm4" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0005.png" id="6_rdstb"]
+[ext_resource type="Texture2D" uid="uid://con6hpkleck07" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0006.png" id="7_u8s7s"]
+[ext_resource type="Texture2D" uid="uid://kio3e2q10c64" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0007.png" id="8_da6ec"]
+[ext_resource type="Texture2D" uid="uid://ccgywmjhxqbcm" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0008.png" id="9_ses6c"]
+[ext_resource type="Texture2D" uid="uid://ckqqmo3jivrbg" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0009.png" id="10_t28iw"]
+[ext_resource type="Texture2D" uid="uid://40ysx3ytxu2i" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0010.png" id="11_unoad"]
+[ext_resource type="Texture2D" uid="uid://cq4ptcuobp36q" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0011.png" id="12_m8tqm"]
+[ext_resource type="Texture2D" uid="uid://c482gatr1kx8d" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0012.png" id="13_of4hq"]
+[ext_resource type="Texture2D" uid="uid://bv1dh8mbvbsea" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0013.png" id="14_scck4"]
+[ext_resource type="Texture2D" uid="uid://cvm5n8d4jww68" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0014.png" id="15_kvkh1"]
+[ext_resource type="Texture2D" uid="uid://drhwono3rkf3i" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0015.png" id="16_1ngoi"]
+[ext_resource type="Texture2D" uid="uid://dfwl4isufq1bw" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0016.png" id="17_eb0t7"]
+[ext_resource type="Texture2D" uid="uid://dlgr6kari4y6h" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0017.png" id="18_yi3eu"]
+[ext_resource type="Texture2D" uid="uid://b503ucr8rknoy" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0018.png" id="19_xmayh"]
+[ext_resource type="Texture2D" uid="uid://cs7lssj1w6hpx" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0019.png" id="20_l1ge7"]
+[ext_resource type="Texture2D" uid="uid://dq0ixtvytx20m" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0020.png" id="21_ubo7o"]
+[ext_resource type="Texture2D" uid="uid://co3le3cw3ulut" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0021.png" id="22_iuufx"]
+[ext_resource type="Texture2D" uid="uid://c1fkeasv2rltm" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0022.png" id="23_dju3b"]
+[ext_resource type="Texture2D" uid="uid://csjter83wdxbw" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0023.png" id="24_eyley"]
+[ext_resource type="Texture2D" uid="uid://btoyo5hj4yi4i" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0024.png" id="25_t1b5v"]
+[ext_resource type="Texture2D" uid="uid://b83r3juwtokmo" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0025.png" id="26_1cq2j"]
+[ext_resource type="Texture2D" uid="uid://dkxv22uk7r5ra" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0026.png" id="27_asbwq"]
+[ext_resource type="Texture2D" uid="uid://cdld5tus3vdjq" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0027.png" id="28_5dcjv"]
+[ext_resource type="Texture2D" uid="uid://davr8dtesmd0m" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0028.png" id="29_g5g4j"]
+[ext_resource type="Texture2D" uid="uid://dr2w1gqa4f26h" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0029.png" id="30_6wah4"]
+[ext_resource type="Texture2D" uid="uid://bhup3mermkprt" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0030.png" id="31_hsw7e"]
+[ext_resource type="Texture2D" uid="uid://bbk34xx5nb3ei" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0031.png" id="32_yw5a8"]
+[ext_resource type="Texture2D" uid="uid://hde82rcwojnn" path="res://UFO-20241103T045230Z-001/UFO/UFO ANIM/0032.png" id="33_73v5j"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ickav"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ww4pr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_c70wf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0njrr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fhxgs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rdstb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_u8s7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_da6ec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ses6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_t28iw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_unoad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_m8tqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_of4hq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_scck4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_kvkh1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_1ngoi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_eb0t7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_yi3eu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_xmayh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_l1ge7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ubo7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_iuufx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_dju3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_eyley")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_t1b5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_1cq2j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_asbwq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_5dcjv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_g5g4j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6wah4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_hsw7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_yw5a8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_73v5j")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 60.0
+}]
+
+[node name="Enemy" instance=ExtResource("1_qyrwl")]
+speed = 200
+hp = 1
+points = 200
+
+[node name="Sprite2D" parent="." index="0"]
+visible = false
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." index="1"]
+position = Vector2(-10, -11)
+scale = Vector2(0.133333, 0.133333)
+sprite_frames = SubResource("SpriteFrames_ickav")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.529309

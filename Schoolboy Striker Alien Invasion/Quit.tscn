@@ -1,0 +1,75 @@
+[gd_scene load_steps=5 format=3 uid="uid://cgh8wdxdrojf6"]
+
+[ext_resource type="Script" path="res://Quit.gd" id="1_0mf8b"]
+[ext_resource type="Theme" uid="uid://dhjoc1xk35is5" path="res://FinalF2.tres" id="2_6n4td"]
+[ext_resource type="Theme" uid="uid://dmuxr22yfxrh" path="res://text.tres" id="3_hijoj"]
+[ext_resource type="FontFile" uid="uid://b3tckeq5v2f1r" path="res://SuperMario256.ttf" id="3_upqhy"]
+
+[node name="Quit" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+script = ExtResource("1_0mf8b")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.619608)
+
+[node name="Yes" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -4.0
+offset_right = -20.0
+offset_bottom = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+theme = ExtResource("2_6n4td")
+theme_override_font_sizes/font_size = 40
+text = "Yes"
+
+[node name="No" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -4.0
+offset_right = 190.0
+offset_bottom = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+theme = ExtResource("2_6n4td")
+theme_override_font_sizes/font_size = 40
+text = "No"
+
+[node name="Label" type="Label" parent="ColorRect"]
+layout_mode = 0
+offset_left = 341.0
+offset_top = 262.0
+offset_right = 808.0
+offset_bottom = 299.0
+theme = ExtResource("3_hijoj")
+theme_override_fonts/font = ExtResource("3_upqhy")
+theme_override_font_sizes/font_size = 27
+text = "Are You Sure Want To Quit?"
+
+[connection signal="pressed" from="ColorRect/Yes" to="." method="_on_yes_pressed"]
+[connection signal="pressed" from="ColorRect/No" to="." method="_on_no_pressed"]

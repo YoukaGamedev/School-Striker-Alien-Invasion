@@ -1,0 +1,9 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://c62dfupf732hw"]
+
+[ext_resource type="FontFile" uid="uid://b3tckeq5v2f1r" path="res://SuperMario256.ttf" id="1_2ecnb"]
+
+[resource]
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 7
+Label/font_sizes/font_size = 12
+Label/fonts/font = ExtResource("1_2ecnb")

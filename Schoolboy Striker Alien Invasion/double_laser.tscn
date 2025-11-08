@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://vrcysepwwt3u"]
+
+[ext_resource type="PackedScene" uid="uid://b0v21hf1h3g1y" path="res://laser.tscn" id="1_sonwk"]
+[ext_resource type="Texture2D" uid="uid://i65jrky5155a" path="res://AMMO-20241102T095728Z-001/AMMO/tembakan roket.png" id="2_6j4aw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mba7m"]
+radius = 27.074
+
+[node name="Laser" instance=ExtResource("1_sonwk")]
+damage = 3
+
+[node name="Sprite2D2" type="Sprite2D" parent="." index="1"]
+position = Vector2(2, 27)
+scale = Vector2(0.0363491, 0.0453704)
+texture = ExtResource("2_6j4aw")
+
+[node name="CollisionShape2D" parent="." index="3"]
+position = Vector2(1, 17)
+shape = SubResource("CircleShape2D_mba7m")

@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://xx1s2h15o8uj"]
+
+[ext_resource type="PackedScene" uid="uid://dpvypao62x2s8" path="res://player.tscn" id="1_yeupc"]
+[ext_resource type="PackedScene" path="res://StaminaBar.tscn" id="2_g2a7b"]
+
+[node name="main" type="Node2D"]
+
+[node name="player" parent="." instance=ExtResource("1_yeupc")]
+
+[node name="StaminaBar" parent="." instance=ExtResource("2_g2a7b")]
+anchors_preset = 0
+anchor_left = 0.0
+anchor_right = 0.0
+offset_left = 8.0
+offset_top = 16.0
+offset_right = 338.0
+offset_bottom = 43.0
+grow_horizontal = 1
+value = 100.0

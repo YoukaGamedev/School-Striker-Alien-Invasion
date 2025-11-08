@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://btciv0420be5m"]
+
+[ext_resource type="PackedScene" uid="uid://dtl3sojkdrod1" path="res://powerup.tscn" id="1_vymhr"]
+[ext_resource type="Script" path="res://heart.gd" id="2_uj841"]
+[ext_resource type="Texture2D" uid="uid://bm7r8lcrg0gpc" path="res://kapal mc-20241102T101706Z-001/kapal mc/PESAWAT MC.png" id="3_rmrln"]
+[ext_resource type="Texture2D" uid="uid://cv03iajslwd2f" path="res://images-removebg-preview (1).png" id="4_n88r0"]
+
+[node name="powerup" instance=ExtResource("1_vymhr")]
+script = ExtResource("2_uj841")
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(74.5, 57.6487)
+scale = Vector2(0.0796875, 0.110563)
+texture = ExtResource("3_rmrln")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." index="1"]
+position = Vector2(107.365, 44.3182)
+scale = Vector2(0.156755, 0.15394)
+texture = ExtResource("4_n88r0")

@@ -1,0 +1,19 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://dmuxr22yfxrh"]
+
+[ext_resource type="FontFile" uid="uid://b3tckeq5v2f1r" path="res://SuperMario256.ttf" id="1_i25se"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k8e25"]
+
+[resource]
+default_font = ExtResource("1_i25se")
+default_font_size = 40
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0)
+Label/constants/line_spacing = 3
+Label/constants/outline_size = 7
+Label/constants/shadow_offset_x = 1
+Label/constants/shadow_offset_y = 1
+Label/constants/shadow_outline_size = 0
+Label/fonts/font = ExtResource("1_i25se")
+Label/styles/normal = SubResource("StyleBoxEmpty_k8e25")

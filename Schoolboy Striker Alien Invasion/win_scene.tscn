@@ -1,0 +1,117 @@
+[gd_scene load_steps=5 format=3 uid="uid://xup8qhdjiume"]
+
+[ext_resource type="Script" path="res://win_scene.gd" id="1_uklfw"]
+[ext_resource type="LabelSettings" uid="uid://sjxym3hyjuj3" path="res://Text_Template.tres" id="2_swly4"]
+[ext_resource type="StyleBox" uid="uid://ug3sh1jxpvul" path="res://win_lay.tres" id="2_ubvka"]
+[ext_resource type="Theme" uid="uid://cgtl0c18acm0f" path="res://FinalF2.tres" id="4_smxjs"]
+
+[node name="WinScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uklfw")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.486275)
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -363.0
+offset_top = -204.0
+offset_right = 354.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("2_ubvka")
+
+[node name="GameOver" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -72.0
+offset_top = 30.0
+offset_right = 72.0
+offset_bottom = 70.0
+grow_horizontal = 2
+text = "You Win"
+label_settings = ExtResource("2_swly4")
+horizontal_alignment = 1
+
+[node name="HighScore" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -120.0
+offset_top = 133.0
+offset_right = 120.0
+offset_bottom = 173.0
+grow_horizontal = 2
+text = "High-Score : 88"
+label_settings = ExtResource("2_swly4")
+
+[node name="Score" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -120.0
+offset_top = 194.0
+offset_right = 120.0
+offset_bottom = 234.0
+grow_horizontal = 2
+text = "Score : 88"
+label_settings = ExtResource("2_swly4")
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -116.0
+offset_top = -140.0
+offset_right = -8.0
+offset_bottom = -92.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("4_smxjs")
+theme_override_font_sizes/font_size = 30
+text = "retry"
+
+[node name="NextButton" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 11.5
+offset_top = -140.0
+offset_right = 132.5
+offset_bottom = -92.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("4_smxjs")
+theme_override_font_sizes/font_size = 30
+text = "next"
+
+[connection signal="pressed" from="Panel/RestartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="Panel/NextButton" to="." method="_on_next_button_pressed"]

@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxlo4k64dna4y"]
+
+[ext_resource type="PackedScene" uid="uid://cnifpx3ltrr4p" path="res://LoadingScreen.tscn" id="1_q45ye"]
+[ext_resource type="PackedScene" uid="uid://cjspn8y2amtp5" path="res://game3.tscn" id="2_l0ay7"]
+
+[node name="LoadingScreen" instance=ExtResource("1_q45ye")]
+scene = ExtResource("2_l0ay7")

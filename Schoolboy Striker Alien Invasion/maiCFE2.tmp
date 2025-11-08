@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cfud2suoiqhi2"]
+
+[ext_resource type="PackedScene" uid="uid://bqclhrqdhd6y6" path="res://player.tscn" id="1_yeupc"]
+[ext_resource type="PackedScene" uid="uid://cbrs0likevm10" path="res://ui.tscn" id="2_g2a7b"]
+
+[node name="main" type="Node2D"]
+
+[node name="player" parent="." instance=ExtResource("1_yeupc")]
+position = Vector2(248, 334)
+
+[node name="ui" parent="." instance=ExtResource("2_g2a7b")]
+offset_left = 576.0
+offset_right = 576.0

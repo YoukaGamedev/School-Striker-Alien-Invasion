@@ -1,0 +1,124 @@
+[gd_scene load_steps=7 format=3 uid="uid://ddd31hsarrcsm"]
+
+[ext_resource type="Theme" uid="uid://b3mqf4vueynob" path="res://button2.tres" id="1_kn8mt"]
+[ext_resource type="Theme" uid="uid://cy2420yenaxup" path="res://button4.tres" id="2_6ckxt"]
+[ext_resource type="PackedScene" uid="uid://b5v3r022aajf2" path="res://ControlSettings.tscn" id="3_xbikc"]
+[ext_resource type="PackedScene" uid="uid://dsoecf7x4b7e4" path="res://Settings2.tscn" id="4_jw0dn"]
+
+[sub_resource type="GDScript" id="GDScript_gj8p1"]
+script/source = "extends Control
+@onready var settings = $\".\"
+@onready var settings_2 = $Settings2
+@onready var margin_container = $\"../MarginContainer\"
+@onready var v_box_container = $\"../MarginContainer/VBoxContainer\"
+@onready var control_settings = $ControlSettings
+
+
+func _on_control_pressed():
+	control_settings.visible = true
+
+
+func _on_back_pressed():
+	settings.visible = false
+	control_settings.visible = false
+
+
+func _on_settings_pressed():
+	settings_2.visible = true
+	settings.visible = true
+"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gb6lg"]
+bg_color = Color(0.359491, 0.221962, 4.81308e-08, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.839216, 0.839216, 0.839216, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[node name="Settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+script = SubResource("GDScript_gj8p1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_kn8mt")
+color = Color(0, 0, 0, 0.454902)
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -174.0
+offset_top = -134.0
+offset_right = 186.0
+offset_bottom = 112.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gb6lg")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = -105.5
+offset_right = 4.0
+offset_bottom = -4.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Settings" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("2_6ckxt")
+text = "  Settings  "
+
+[node name="Control" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_6ckxt")
+text = "Control"
+
+[node name="Back" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_6ckxt")
+text = "Back"
+
+[node name="ControlSettings" parent="." instance=ExtResource("3_xbikc")]
+visible = false
+layout_mode = 1
+
+[node name="Settings2" parent="." instance=ExtResource("4_jw0dn")]
+visible = false
+layout_mode = 1
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Control" to="." method="_on_control_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Back" to="." method="_on_back_pressed"]

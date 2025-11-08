@@ -1,0 +1,16 @@
+[gd_scene load_steps=10 format=3 uid="uid://dma2bokyqt2xv"]
+
+[ext_resource type="PackedScene" uid="uid://cl5mhia82om5s" path="res://game.tscn" id="1_byqlp"]
+[ext_resource type="Script" uid="uid://baeuafyaontqu" path="res://game2.gd" id="2_l35yy"]
+[ext_resource type="PackedScene" uid="uid://b1s2s75d6egxr" path="res://enemy.tscn" id="3_1ol3c"]
+[ext_resource type="PackedScene" uid="uid://dky1j3pkyado1" path="res://diver_enemy.tscn" id="4_arllr"]
+[ext_resource type="PackedScene" uid="uid://coouluk563uv" path="res://archer.tscn" id="5_3w17r"]
+[ext_resource type="PackedScene" uid="uid://btciv0420be5m" path="res://heart.tscn" id="6_cvw2x"]
+[ext_resource type="PackedScene" uid="uid://rik8s2abshan" path="res://ufo.tscn" id="6_s86vp"]
+[ext_resource type="PackedScene" uid="uid://dtl3sojkdrod1" path="res://powerup.tscn" id="7_ya28v"]
+[ext_resource type="PackedScene" uid="uid://cp2gxb74hvx2s" path="res://double_blast.tscn" id="9_64oi0"]
+
+[node name="Game" instance=ExtResource("1_byqlp")]
+script = ExtResource("2_l35yy")
+enemy_scenes = Array[PackedScene]([ExtResource("3_1ol3c"), ExtResource("4_arllr"), ExtResource("5_3w17r"), ExtResource("6_s86vp")])
+powerup_scenes = Array[PackedScene]([ExtResource("6_cvw2x"), ExtResource("7_ya28v"), ExtResource("9_64oi0")])

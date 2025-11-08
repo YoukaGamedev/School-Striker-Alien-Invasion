@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bxdxuylaik03r"
+path="res://.godot/imported/boss theme.mp3-a57d9f26a88e8b06427ef7ff24fd16f6.mp3str"
+
+[deps]
+
+source_file="res://boss theme.mp3"
+dest_files=["res://.godot/imported/boss theme.mp3-a57d9f26a88e8b06427ef7ff24fd16f6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

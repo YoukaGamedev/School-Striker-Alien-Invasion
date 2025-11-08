@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://o5130gjjrtpi"
+path="res://.godot/imported/laser-shot-ingame-230500.mp3-1401b4e1c7989ec6d65dfcd55f23187e.mp3str"
+
+[deps]
+
+source_file="res://Efek tembakan, Efek level up, efek ledakan-20241103T043844Z-001/Efek tembakan, Efek level up, efek ledakan/laser-shot-ingame-230500.mp3"
+dest_files=["res://.godot/imported/laser-shot-ingame-230500.mp3-1401b4e1c7989ec6d65dfcd55f23187e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

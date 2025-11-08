@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://cckeb0qik558k"]
+
+[ext_resource type="PackedScene" uid="uid://cnr18yqth4a2c" path="res://Uvo Animasi.glb" id="1_12cja"]
+
+[node name="Uvo" type="Node3D"]
+
+[node name="Uvo Animasi" parent="." instance=ExtResource("1_12cja")]
+
+[node name="Camera3D" type="Camera3D" parent="Uvo Animasi"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.78836)

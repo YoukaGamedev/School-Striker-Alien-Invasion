@@ -1,0 +1,301 @@
+[gd_scene load_steps=10 format=3 uid="uid://b5v3r022aajf2"]
+
+[ext_resource type="Theme" uid="uid://cgtl0c18acm0f" path="res://FinalF2.tres" id="1_qtsas"]
+[ext_resource type="FontFile" uid="uid://b3tckeq5v2f1r" path="res://SuperMario256.ttf" id="2_vpcdb"]
+[ext_resource type="Theme" uid="uid://i0dfgacv2su6" path="res://text.tres" id="3_lep67"]
+
+[sub_resource type="GDScript" id="GDScript_gj8p1"]
+script/source = "extends Control
+@onready var options = $\".\"
+@onready var margin_container = $\"../MarginContainer\"
+@onready var h_slider_2 = $Text/Graphic/HSlider2
+@onready var h_slider = $Text/Volume/HSlider
+@onready var h_slider_3 = $Text/Volume2/HSlider3
+@onready var control_settings = $\".\"
+
+
+
+var default_value = 50 # Ganti dengan nilai default yang Anda inginkan
+
+func _ready():
+	pass
+	
+func _on_back_pressed():
+	control_settings.visible = false
+"
+
+[sub_resource type="Theme" id="Theme_fybs1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2n5cl"]
+
+[sub_resource type="FontFile" id="FontFile_j6c3l"]
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/16/0/kerning_overrides/16/0 = Vector2(0, 0)
+cache/0/16/0/kerning_overrides/100/0 = Vector2(0, 0)
+cache/0/16/0/kerning_overrides/80/0 = Vector2(0, 0)
+cache/0/16/0/kerning_overrides/50/0 = Vector2(0, 0)
+cache/0/100/0/ascent = 0.0
+cache/0/100/0/descent = 0.0
+cache/0/100/0/underline_position = 0.0
+cache/0/100/0/underline_thickness = 0.0
+cache/0/100/0/scale = 1.0
+cache/0/100/0/kerning_overrides/16/0 = Vector2(0, 0)
+cache/0/100/0/kerning_overrides/100/0 = Vector2(0, 0)
+cache/0/100/0/kerning_overrides/80/0 = Vector2(0, 0)
+cache/0/100/0/kerning_overrides/50/0 = Vector2(0, 0)
+cache/0/80/0/ascent = 0.0
+cache/0/80/0/descent = 0.0
+cache/0/80/0/underline_position = 0.0
+cache/0/80/0/underline_thickness = 0.0
+cache/0/80/0/scale = 1.0
+cache/0/80/0/kerning_overrides/16/0 = Vector2(0, 0)
+cache/0/80/0/kerning_overrides/100/0 = Vector2(0, 0)
+cache/0/80/0/kerning_overrides/80/0 = Vector2(0, 0)
+cache/0/80/0/kerning_overrides/50/0 = Vector2(0, 0)
+cache/0/50/0/ascent = 0.0
+cache/0/50/0/descent = 0.0
+cache/0/50/0/underline_position = 0.0
+cache/0/50/0/underline_thickness = 0.0
+cache/0/50/0/scale = 1.0
+cache/0/50/0/kerning_overrides/16/0 = Vector2(0, 0)
+cache/0/50/0/kerning_overrides/100/0 = Vector2(0, 0)
+cache/0/50/0/kerning_overrides/80/0 = Vector2(0, 0)
+cache/0/50/0/kerning_overrides/50/0 = Vector2(0, 0)
+
+[sub_resource type="Theme" id="Theme_1cgr5"]
+default_font = SubResource("FontFile_j6c3l")
+default_font_size = 50
+Label/colors/font_color = Color(1, 1, 1, 1)
+Label/colors/font_outline_color = Color(1, 1, 1, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0)
+Label/constants/line_spacing = 3
+Label/constants/outline_size = 0
+Label/constants/shadow_offset_x = 1
+Label/constants/shadow_offset_y = 1
+Label/constants/shadow_outline_size = 1
+Label/styles/normal = SubResource("StyleBoxEmpty_2n5cl")
+
+[sub_resource type="LabelSettings" id="LabelSettings_lfeep"]
+font = ExtResource("2_vpcdb")
+font_size = 50
+shadow_size = 50
+
+[node name="ControlSettings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+script = SubResource("GDScript_gj8p1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.588235)
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -77.0
+offset_top = -112.0
+offset_right = 80.0
+offset_bottom = -62.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 4
+theme = ExtResource("1_qtsas")
+theme_override_font_sizes/font_size = 30
+text = "Back"
+
+[node name="Text" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 299.0
+offset_top = -219.0
+offset_right = 991.0
+offset_bottom = 233.0
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+theme_override_constants/separation = 40
+
+[node name="Graphic" type="Label" parent="Text"]
+visibility_layer = 513
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Up"
+
+[node name="ColorRect" type="ColorRect" parent="Text/Graphic"]
+modulate = Color(0.241156, 0.241156, 0.241156, 1)
+layout_mode = 0
+offset_left = -19.0
+offset_top = -8.0
+offset_right = 722.0
+offset_bottom = 59.0
+theme = SubResource("Theme_fybs1")
+color = Color(0, 0, 0, 0.223529)
+
+[node name="Label" type="Label" parent="Text/Graphic"]
+layout_mode = 0
+offset_left = 619.0
+offset_top = 6.25
+offset_right = 671.0
+offset_bottom = 73.25
+theme = SubResource("Theme_1cgr5")
+text = "W"
+label_settings = SubResource("LabelSettings_lfeep")
+
+[node name="Volume" type="Label" parent="Text"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Down"
+
+[node name="ColorRect3" type="ColorRect" parent="Text/Volume"]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -9.0
+offset_right = 722.0
+offset_bottom = 58.0
+color = Color(0, 0, 0, 0.223529)
+
+[node name="Label2" type="Label" parent="Text/Volume"]
+layout_mode = 0
+offset_left = 619.0
+offset_top = 4.5
+offset_right = 666.0
+offset_bottom = 71.5
+theme = SubResource("Theme_1cgr5")
+text = "S"
+label_settings = SubResource("LabelSettings_lfeep")
+horizontal_alignment = 1
+
+[node name="Volume2" type="Label" parent="Text"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Right"
+
+[node name="ColorRect4" type="ColorRect" parent="Text/Volume2"]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -11.0
+offset_right = 722.0
+offset_bottom = 56.0
+color = Color(0, 0, 0, 0.223529)
+
+[node name="Label3" type="Label" parent="Text/Volume2"]
+layout_mode = 0
+offset_left = 618.0
+offset_top = 3.75
+offset_right = 665.0
+offset_bottom = 70.75
+theme = SubResource("Theme_1cgr5")
+text = "D"
+label_settings = SubResource("LabelSettings_lfeep")
+horizontal_alignment = 1
+
+[node name="Volume3" type="Label" parent="Text"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Left"
+
+[node name="ColorRect5" type="ColorRect" parent="Text/Volume3"]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -11.0
+offset_right = 722.0
+offset_bottom = 56.0
+color = Color(0, 0, 0, 0.223529)
+
+[node name="Label4" type="Label" parent="Text/Volume3"]
+layout_mode = 0
+offset_left = 619.0
+offset_top = -1.0
+offset_right = 666.0
+offset_bottom = 66.0
+theme = SubResource("Theme_1cgr5")
+text = "A"
+label_settings = SubResource("LabelSettings_lfeep")
+horizontal_alignment = 1
+
+[node name="Volume4" type="Label" parent="Text"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Shoot"
+
+[node name="ColorRect6" type="ColorRect" parent="Text/Volume4"]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -11.0
+offset_right = 722.0
+offset_bottom = 56.0
+color = Color(0, 0, 0, 0.223529)
+
+[node name="Label5" type="Label" parent="Text/Volume4"]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 1.25
+offset_right = 704.0
+offset_bottom = 68.25
+theme = SubResource("Theme_1cgr5")
+text = "Space"
+label_settings = SubResource("LabelSettings_lfeep")
+horizontal_alignment = 1
+
+[node name="Volume5" type="Label" parent="Text"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Reset"
+
+[node name="ColorRect6" type="ColorRect" parent="Text/Volume5"]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -11.0
+offset_right = 722.0
+offset_bottom = 56.0
+color = Color(0, 0, 0, 0.223529)
+
+[node name="Label5" type="Label" parent="Text/Volume5"]
+layout_mode = 0
+offset_left = 570.0
+offset_top = 5.0
+offset_right = 710.0
+offset_bottom = 72.0
+theme = SubResource("Theme_1cgr5")
+text = "R"
+label_settings = SubResource("LabelSettings_lfeep")
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -146.0
+offset_top = 24.0
+offset_right = 146.0
+offset_bottom = 91.0
+grow_horizontal = 2
+theme = ExtResource("3_lep67")
+text = "Control "
+label_settings = SubResource("LabelSettings_lfeep")
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

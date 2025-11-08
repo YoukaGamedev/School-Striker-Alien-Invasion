@@ -1,0 +1,63 @@
+[gd_scene load_steps=7 format=3 uid="uid://m6yi5xk8tg28"]
+
+[ext_resource type="PackedScene" uid="uid://b1s2s75d6egxr" path="res://enemy.tscn" id="1_ib814"]
+[ext_resource type="Texture2D" uid="uid://8t74rc7mk0v5" path="res://KAPAL KROCO-20241102T110457Z-001/KAPAL KROCO/Kapal Sedang.png" id="2_5v0nn"]
+[ext_resource type="Texture2D" uid="uid://dr0net0ubivhf" path="res://KAPAL KROCO-20241102T110457Z-001/KAPAL KROCO/Kapal Sedang rusak 3.png" id="2_rxwwv"]
+[ext_resource type="Texture2D" uid="uid://bc5lqxqs0dfuf" path="res://KAPAL KROCO-20241102T110457Z-001/KAPAL KROCO/Kapal Sedang rusak 2.png" id="3_rgypg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_46ql8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_rxwwv")
+}],
+"loop": true,
+"name": &"broke",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_rgypg")
+}],
+"loop": true,
+"name": &"semi",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_5v0nn")
+}],
+"loop": true,
+"name": &"strong",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_e8eiq"]
+radius = 75.0
+height = 310.0
+
+[node name="Enemy" instance=ExtResource("1_ib814")]
+speed = 90
+hp = 10
+points = 500
+
+[node name="Sprite2D" parent="." index="0"]
+visible = false
+position = Vector2(-34.1111, -28.625)
+scale = Vector2(0.208102, 0.208102)
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." index="1"]
+position = Vector2(-18.7777, -21.5)
+scale = Vector2(0.223148, 0.223148)
+sprite_frames = SubResource("SpriteFrames_46ql8")
+animation = &"strong"
+
+[node name="CollisionShape2D" parent="." index="3"]
+position = Vector2(-38, -6)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_e8eiq")

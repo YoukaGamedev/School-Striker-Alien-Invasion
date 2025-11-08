@@ -1,0 +1,90 @@
+[gd_scene load_steps=7 format=3 uid="uid://ba8vmr01cnko7"]
+
+[ext_resource type="Theme" uid="uid://b3mqf4vueynob" path="res://button2.tres" id="1_ocj0q"]
+[ext_resource type="Script" path="res://SettingsIngame.gd" id="1_p32pp"]
+[ext_resource type="Theme" uid="uid://ccfsiv4jvpm7k" path="res://FinalF.tres" id="3_6w4qo"]
+[ext_resource type="Theme" uid="uid://cre7683tqe3ie" path="res://Text2.tres" id="3_7lfb5"]
+[ext_resource type="Theme" uid="uid://cgtl0c18acm0f" path="res://FinalF2.tres" id="4_1ej85"]
+[ext_resource type="Theme" uid="uid://i0dfgacv2su6" path="res://text.tres" id="6_f33x3"]
+
+[node name="Settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+script = ExtResource("1_p32pp")
+metadata/_edit_vertical_guides_ = [442.0, 706.0]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_ocj0q")
+color = Color(0, 0, 0, 0.772549)
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -184.0
+offset_top = -145.0
+offset_right = 184.0
+offset_bottom = 142.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_7lfb5")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+offset_left = 445.0
+offset_top = 283.0
+offset_right = 705.0
+offset_bottom = 459.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("3_6w4qo")
+theme_override_constants/separation = 12
+
+[node name="Settings" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("4_1ej85")
+text = "  Settings  "
+
+[node name="Credit" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("4_1ej85")
+text = "Credit"
+
+[node name="Back" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("4_1ej85")
+text = "Back"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -97.0
+offset_top = 213.0
+offset_right = -2.0
+offset_bottom = 236.0
+grow_horizontal = 2
+scale = Vector2(2, 2)
+theme = ExtResource("6_f33x3")
+theme_override_font_sizes/font_size = 20
+text = "Options"
+
+[connection signal="pressed" from="VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Credit" to="." method="_on_credit_pressed"]
+[connection signal="pressed" from="VBoxContainer/Back" to="." method="_on_back_pressed"]

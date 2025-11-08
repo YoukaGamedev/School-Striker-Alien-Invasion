@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b8mwgppie2jba"
+path="res://.godot/imported/MENU TES RESULT (mp3cut.net).mp3-14448dd71ec9c69f4ddb59b9c1c7c817.mp3str"
+
+[deps]
+
+source_file="res://drive-download-20241102T085708Z-001/MENU TES RESULT (mp3cut.net).mp3"
+dest_files=["res://.godot/imported/MENU TES RESULT (mp3cut.net).mp3-14448dd71ec9c69f4ddb59b9c1c7c817.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

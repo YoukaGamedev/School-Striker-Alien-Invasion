@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dky1j3pkyado1"]
+
+[ext_resource type="PackedScene" uid="uid://b1s2s75d6egxr" path="res://enemy.tscn" id="1_govlp"]
+[ext_resource type="Texture2D" uid="uid://dsj6rbec1bm05" path="res://KAPAL KROCO-20241102T110457Z-001/KAPAL KROCO/Kapal Kecil.png" id="2_13njo"]
+
+[node name="DiverEnemy" instance=ExtResource("1_govlp")]
+speed = 400
+hp = 1
+points = 200
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-2, -5)
+scale = Vector2(0.150405, 0.152778)
+texture = ExtResource("2_13njo")
+
+[node name="CollisionShape2D" parent="." index="2"]
+position = Vector2(-4, 11)

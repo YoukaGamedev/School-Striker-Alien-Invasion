@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5pjalg83x2gy"
+path="res://.godot/imported/power_up_grab-88510.mp3-e7b4a5d8cfb4641b3c97df391c25b527.mp3str"
+
+[deps]
+
+source_file="res://Efek tembakan, Efek level up, efek ledakan-20241103T043844Z-001/Efek tembakan, Efek level up, efek ledakan/power_up_grab-88510.mp3"
+dest_files=["res://.godot/imported/power_up_grab-88510.mp3-e7b4a5d8cfb4641b3c97df391c25b527.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

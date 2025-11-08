@@ -1,0 +1,9 @@
+[gd_scene load_steps=4 format=3 uid="uid://c5lbkbcgowv6x"]
+
+[ext_resource type="PackedScene" uid="uid://cnifpx3ltrr4p" path="res://LoadingScreen.tscn" id="1_bugha"]
+[ext_resource type="Script" path="res://LoadingScreen2.gd" id="2_j67go"]
+[ext_resource type="PackedScene" uid="uid://dma2bokyqt2xv" path="res://game2.tscn" id="3_656xq"]
+
+[node name="LoadingScreen" instance=ExtResource("1_bugha")]
+script = ExtResource("2_j67go")
+scene = ExtResource("3_656xq")
