@@ -4,6 +4,6 @@
 
 [resource]
 Label/colors/font_outline_color = Color(0, 0, 0, 1)
-Label/constants/outline_size = 7
-Label/font_sizes/font_size = 12
+Label/constants/outline_size = 0
+Label/font_sizes/font_size = 10
 Label/fonts/font = ExtResource("1_2ecnb")

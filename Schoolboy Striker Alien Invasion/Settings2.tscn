@@ -1,11 +1,11 @@
 [gd_scene load_steps=28 format=4 uid="uid://dsoecf7x4b7e4"]
 
-[ext_resource type="Script" path="res://Settings3.gd" id="1_v3d08"]
+[ext_resource type="Script" uid="uid://d1vilumd55l6m" path="res://Settings3.gd" id="1_v3d08"]
 [ext_resource type="Theme" uid="uid://c62dfupf732hw" path="res://minitext.tres" id="2_83r6x"]
 [ext_resource type="Theme" uid="uid://dwehpbxvkjm47" path="res://slider.tres" id="2_xu27i"]
 [ext_resource type="Theme" uid="uid://b7c47t5ndwujy" path="res://optionB.tres" id="3_3aete"]
 [ext_resource type="PackedScene" uid="uid://b5v3r022aajf2" path="res://ControlSettings.tscn" id="4_k0w5u"]
-[ext_resource type="Theme" uid="uid://dhjoc1xk35is5" path="res://FinalF2.tres" id="4_wmvg1"]
+[ext_resource type="Theme" uid="uid://dcphnhrxpmjqd" path="res://button4.tres" id="5_rqx4b"]
 [ext_resource type="Theme" uid="uid://dmuxr22yfxrh" path="res://text.tres" id="6_w5g7i"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fn3uu"]
@@ -1329,7 +1329,7 @@ cache/0/50/0/kerning_overrides/27/0 = Vector2(0, 0)
 cache/0/50/0/kerning_overrides/30/0 = Vector2(0, 0)
 cache/0/50/0/kerning_overrides/50/0 = Vector2(0, 0)
 
-[sub_resource type="Image" id="Image_ew7ys"]
+[sub_resource type="Image" id="Image_3272v"]
 data = {
 "data": PackedByteArray("////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8j////mf///77///+/////v////7////+/////v////7////+/////v////77///+Y////If///wD///8A////mf///7////+/////v////7////+/////v////7////+/////v////7////+/////v////5f///8A////AP///77///+/////v////7////+/////v////7////+/////v////7/t7e3D////v////7////++////AP///wD///+/////v////7////+/////v////7////+/////v////7+xsbHRJSUl/LKystH///+/////v////wD///8A////v////7////+/////v////7////+/////v////7+wsLDRICAg/hoaGv9UVFTr////v////7////8A////AP///7////+/////v////7////+/////v////7+wsLDRICAg/hoaGv9OTk7t+Pj4wf///7////+/////AP///wD///+/////v/39/cDe3t7G////v////7+vr6/SICAg/hoaGv9PT0/t+Pj4wf///7////+/////v////wD///8A////v/39/cBaWlrqLS0t+dTU1Miurq7SICAg/hoaGv9PT0/t+Pj4wf///7////+/////v////7////8A////AP///7/o6OjENjY29hoaGv8rKyv6ICAg/hoaGv9RUVHt+Pj4wf///7////+/////v////7////+/////AP///wD///+/////v+Li4sU2Njb2Ghoa/xoaGv9RUVHt+Pj4wf///7////+/////v////7////+/////v////wD///8A////v////7////+/4uLixTY2NvZRUVHs+Pj4wf///7////+/////v////7////+/////v////7////8A////AP///77///+/////v////7/m5ubF+Pj4wf///7////+/////v////7////+/////v////7////+9////AP///wD///+Y////v////7////+/////v////7////+/////v////7////+/////v////7////+/////lv///wD///8A////If///5f///++////v////7////+/////v////7////+/////v////7////+9////lv///yD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AA=="),
 "format": "RGBA8",
@@ -1339,9 +1339,9 @@ data = {
 }
 
 [sub_resource type="ImageTexture" id="ImageTexture_0d0sq"]
-image = SubResource("Image_ew7ys")
+image = SubResource("Image_3272v")
 
-[sub_resource type="Image" id="Image_abmhu"]
+[sub_resource type="Image" id="Image_e2oi0"]
 data = {
 "data": PackedByteArray("////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8N////YP///4j///+t////rf///4j///9f////C////wD///8A////AP///wD///8A////AP///wD///84////q8bGxv/Gxsb/xsbG/8bGxv/Gxsb/xsbG/////6j///8z////AP///wD///8A////AP///wD///84////v8bGxv/Gxsb/xsbG/8bGxv/Gxsb/xsbG/8bGxv/Gxsb/////vv///zL///8A////AP///wD///8M////q8bGxv/Gxsb/sLCw/1FRUf8rKyv/Kysr/1NTU/+xsbH/xsbG/8bGxv////+o////Cv///wD///8A////YcbGxv/Gxsb/sLCw/yUlJf8aGhr/Ghoa/xoaGv8aGhr/Jycn/7Ozs//Gxsb/xsbG/////2D///8A////AP///4nGxsb/xsbG/1FRUf8aGhr/Ghoa/xoaGv8aGhr/Ghoa/xoaGv9WVlb/xsbG/8bGxv////+a////AP///wD///+uxsbG/8bGxv8rKyv/Ghoa/xoaGv8aGhr/Ghoa/xoaGv8aGhr/Kysr/8bGxv/Gxsb/////tP///wD///8A////rcbGxv/Gxsb/Kysr/xoaGv8aGhr/Ghoa/xoaGv8aGhr/Ghoa/ywsLP/Gxsb/xsbG/////7T///8A////AP///4jGxsb/xsbG/1NTU/8aGhr/Ghoa/xoaGv8aGhr/Ghoa/xoaGv9YWFj/xsbG/8bGxv////+Y////AP///wD///9fxsbG/8bGxv+ysrL/Jycn/xoaGv8aGhr/Ghoa/xoaGv8qKir/tbW1/8bGxv/Gxsb/////Xv///wD///8A////C////6nGxsb/xsbG/7Ozs/9WVlb/Kysr/ywsLP9YWFj/tbW1/8bGxv/Gxsb/////pf///wn///8A////AP///wD///80////vsbGxv/Gxsb/xsbG/8bGxv/Gxsb/xsbG/8bGxv/Gxsb/////vf///y7///8A////AP///wD///8A////AP///zL///+oxsbG/8bGxv/Gxsb/xsbG/8bGxv/Gxsb/////pf///y7///8A////AP///wD///8A////AP///wD///8A////Cv///2D///+a////tP///7T///+Y////Xv///wn///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AA=="),
 "format": "RGBA8",
@@ -1351,9 +1351,9 @@ data = {
 }
 
 [sub_resource type="ImageTexture" id="ImageTexture_bwm35"]
-image = SubResource("Image_abmhu")
+image = SubResource("Image_e2oi0")
 
-[sub_resource type="Image" id="Image_vmcbv"]
+[sub_resource type="Image" id="Image_iq1vy"]
 data = {
 "data": PackedByteArray("////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wAqKioMGhoaQxoaGmkbGxt6GxsbehoaGmkbGxtCLi4uC////wD///8A////AP///wD///8A////AP///wAdHR0sGxsbehoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBsbG3oeHh4q////AP///wD///8A////AP///wAdHR0sGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagB4eHir///8A////AP///wAqKioMGxsbehoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAbGxt5Li4uC////wD///8AGhoaQxoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBsbG0H///8A////ABoaGmkaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAbGxto////AP///wAbGxt6GhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGxsbev///wD///8AGxsbehoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBsbG3n///8A////ABoaGmkaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAbGxtn////AP///wAbGxtCGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGxsbQf///wD///8ALi4uCxsbG3oaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGxsbeTMzMwr///8A////AP///wAeHh4qGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagB8fHyn///8A////AP///wD///8A////AB4eHiobGxt5GhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGxsbeR8fHyn///8A////AP///wD///8A////AP///wD///8ALi4uCxsbG0EbGxtoGxsbehsbG3kbGxtnGxsbQTMzMwr///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AA=="),
 "format": "RGBA8",
@@ -1363,9 +1363,9 @@ data = {
 }
 
 [sub_resource type="ImageTexture" id="ImageTexture_qnk6t"]
-image = SubResource("Image_vmcbv")
+image = SubResource("Image_iq1vy")
 
-[sub_resource type="Image" id="Image_o5010"]
+[sub_resource type="Image" id="Image_siull"]
 data = {
 "data": PackedByteArray("////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wAhISEXGxsbZxoaGn8aGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGn8bGxtmIiIiFv///wD///8AGxsbZxoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBsbG2X///8A////ABoaGn8aGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhp/////AP///wAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagP///wD///8AGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoD///8A////ABoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqA////AP///wAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagP///wD///8AGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoD///8A////ABoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqA////AP///wAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagP///wD///8AGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoD///8A////ABoaGn8aGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhp/////AP///wAbGxtmGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhqAHBwcZP///wD///8AIiIiFhsbG2UaGhp/GhoagBoaGoAaGhqAGhoagBoaGoAaGhqAGhoagBoaGoAaGhp/HBwcZCQkJBX///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AA=="),
 "format": "RGBA8",
@@ -1375,7 +1375,7 @@ data = {
 }
 
 [sub_resource type="ImageTexture" id="ImageTexture_xpkb6"]
-image = SubResource("Image_o5010")
+image = SubResource("Image_siull")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gwnb2"]
 content_margin_left = 4.0
@@ -1466,7 +1466,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0, 0, 0.490196)
+color = Color(0, 0, 0, 0.25882354)
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 layout_mode = 1
@@ -1476,32 +1476,32 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -426.0
-offset_top = -174.0
+offset_top = -203.0
 offset_right = 424.0
-offset_bottom = 126.0
+offset_bottom = 102.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
 layout_mode = 2
+theme_override_constants/separation = 12
 
 [node name="Vol_label" type="Label" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 theme = ExtResource("2_83r6x")
-text = "Volume"
+text = "Music"
 
-[node name="Volume" type="HSlider" parent="MarginContainer/VBoxContainer"]
+[node name="Music" type="HSlider" parent="MarginContainer/VBoxContainer"]
 self_modulate = Color(0.960784, 0.768627, 0, 1)
 layout_mode = 2
 theme = ExtResource("2_xu27i")
-min_value = -100.0
-max_value = 6.0
-value = -47.0
+value = 100.0
 tick_count = 5
 ticks_on_borders = true
+ticks_position = 3
 
-[node name="Mute_label" type="Label" parent="MarginContainer/VBoxContainer/Volume"]
-layout_mode = 2
+[node name="Mute_label" type="Label" parent="MarginContainer/VBoxContainer/Music"]
+layout_mode = 0
 offset_left = 770.0
 offset_top = -27.0
 offset_right = 888.0
@@ -1510,7 +1510,7 @@ theme = ExtResource("2_83r6x")
 text = "Mute"
 vertical_alignment = 1
 
-[node name="Mute" type="CheckBox" parent="MarginContainer/VBoxContainer/Volume/Mute_label"]
+[node name="Mute" type="CheckBox" parent="MarginContainer/VBoxContainer/Music/Mute_label"]
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
@@ -1525,47 +1525,91 @@ grow_horizontal = 0
 grow_vertical = 2
 theme = SubResource("Theme_46do2")
 
-[node name="Graphic" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="Vol_label2" type="Label" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 theme = ExtResource("2_83r6x")
-text = "Resolutions
-"
+text = "UI sounds"
 
-[node name="OptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer"]
-self_modulate = Color(0.961834, 0.768234, 1.54018e-06, 1)
+[node name="UI" type="HSlider" parent="MarginContainer/VBoxContainer"]
+self_modulate = Color(0.960784, 0.768627, 0, 1)
 layout_mode = 2
-theme = ExtResource("3_3aete")
-item_count = 3
-popup/item_0/text = "HD"
-popup/item_1/text = "SD"
-popup/item_1/id = 1
-popup/item_2/text = "Standard"
-popup/item_2/id = 2
+theme = ExtResource("2_xu27i")
+value = 100.0
+tick_count = 5
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="Vol_label3" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_83r6x")
+text = "SFX"
+
+[node name="SFX" type="HSlider" parent="MarginContainer/VBoxContainer"]
+self_modulate = Color(0.960784, 0.768627, 0, 1)
+layout_mode = 2
+theme = ExtResource("2_xu27i")
+value = 100.0
+tick_count = 5
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="Vol_label4" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_83r6x")
+text = "Ambient"
+
+[node name="Ambient" type="HSlider" parent="MarginContainer/VBoxContainer"]
+self_modulate = Color(0.960784, 0.768627, 0, 1)
+layout_mode = 2
+theme = ExtResource("2_xu27i")
+value = 100.0
+tick_count = 5
+ticks_on_borders = true
+ticks_position = 3
 
 [node name="Graphic2" type="Label" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 theme = ExtResource("2_83r6x")
-text = "Mode
-"
+text = "Mode"
 
 [node name="OptionButton2" type="OptionButton" parent="MarginContainer/VBoxContainer"]
 self_modulate = Color(0.961834, 0.768234, 1.54018e-06, 1)
 layout_mode = 2
 theme = ExtResource("3_3aete")
-item_count = 2
-popup/item_0/text = "Fullscreen"
-popup/item_1/text = "Windowed"
+item_count = 5
+popup/item_0/text = "Windowed"
+popup/item_0/id = 0
+popup/item_1/text = "Maximized"
 popup/item_1/id = 1
+popup/item_2/text = "Minimized"
+popup/item_2/id = 2
+popup/item_3/text = "Fullscreen"
+popup/item_3/id = 3
+popup/item_4/text = "Exlusive Fullscreen"
+popup/item_4/id = 4
+
+[node name="Apply" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("5_rqx4b")
+theme_override_font_sizes/font_size = 14
+text = "Apply Screen"
 
 [node name="Reset" type="Button" parent="."]
-layout_mode = 0
-offset_left = 675.0
-offset_top = 518.0
-offset_right = 832.0
-offset_bottom = 568.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 88.0
+offset_top = -129.0
+offset_right = 208.0
+offset_bottom = -89.0
+grow_horizontal = 2
+grow_vertical = 0
 size_flags_vertical = 4
-theme = ExtResource("4_wmvg1")
-theme_override_font_sizes/font_size = 30
+theme = ExtResource("5_rqx4b")
+theme_override_font_sizes/font_size = 20
 text = "Reset"
 
 [node name="Control" type="Button" parent="."]
@@ -1575,15 +1619,15 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -83.0
-offset_top = -130.0
-offset_right = 74.0
-offset_bottom = -80.0
+offset_left = -60.0
+offset_top = -127.0
+offset_right = 60.0
+offset_bottom = -87.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_vertical = 4
-theme = ExtResource("4_wmvg1")
-theme_override_font_sizes/font_size = 30
+theme = ExtResource("5_rqx4b")
+theme_override_font_sizes/font_size = 20
 text = "Control"
 
 [node name="Back" type="Button" parent="."]
@@ -1593,15 +1637,15 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -263.0
-offset_top = -130.0
-offset_right = -106.0
-offset_bottom = -80.0
+offset_left = -204.0
+offset_top = -126.0
+offset_right = -84.0
+offset_bottom = -86.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_vertical = 4
-theme = ExtResource("4_wmvg1")
-theme_override_font_sizes/font_size = 30
+theme = ExtResource("5_rqx4b")
+theme_override_font_sizes/font_size = 20
 text = "Back"
 
 [node name="Label" type="Label" parent="."]
@@ -1611,8 +1655,8 @@ anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -72.0
 offset_top = 88.0
-offset_right = 72.0
-offset_bottom = 143.0
+offset_right = 25.0
+offset_bottom = 107.0
 grow_horizontal = 2
 theme = ExtResource("6_w5g7i")
 text = "Settings"
@@ -1621,10 +1665,13 @@ text = "Settings"
 visible = false
 layout_mode = 1
 
-[connection signal="value_changed" from="MarginContainer/VBoxContainer/Volume" to="." method="_on_volume_value_changed"]
-[connection signal="toggled" from="MarginContainer/VBoxContainer/Volume/Mute_label/Mute" to="." method="_on_mute_toggled"]
-[connection signal="item_selected" from="MarginContainer/VBoxContainer/OptionButton" to="." method="_on_option_button_item_selected"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/Music" to="." method="_on_music_value_changed"]
+[connection signal="toggled" from="MarginContainer/VBoxContainer/Music/Mute_label/Mute" to="." method="_on_mute_toggled"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/UI" to="." method="_on_ui_value_changed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/SFX" to="." method="_on_sfx_value_changed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/Ambient" to="." method="_on_ambient_value_changed"]
 [connection signal="item_selected" from="MarginContainer/VBoxContainer/OptionButton2" to="." method="_on_option_button_2_item_selected"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Apply" to="." method="_on_apply_pressed"]
 [connection signal="pressed" from="Reset" to="." method="_on_reset_pressed"]
 [connection signal="pressed" from="Control" to="." method="_on_control_pressed"]
 [connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://cgh8wdxdrojf6"]
 
-[ext_resource type="Script" path="res://Quit.gd" id="1_0mf8b"]
-[ext_resource type="Theme" uid="uid://dhjoc1xk35is5" path="res://FinalF2.tres" id="2_6n4td"]
+[ext_resource type="Script" uid="uid://baijsuqsk1c1e" path="res://Quit.gd" id="1_0mf8b"]
+[ext_resource type="Theme" uid="uid://dcphnhrxpmjqd" path="res://button4.tres" id="2_6nkao"]
 [ext_resource type="Theme" uid="uid://dmuxr22yfxrh" path="res://text.tres" id="3_hijoj"]
 [ext_resource type="FontFile" uid="uid://b3tckeq5v2f1r" path="res://SuperMario256.ttf" id="3_upqhy"]
 
@@ -38,7 +38,7 @@ offset_bottom = 59.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 4
-theme = ExtResource("2_6n4td")
+theme = ExtResource("2_6nkao")
 theme_override_font_sizes/font_size = 40
 text = "Yes"
 
@@ -56,7 +56,7 @@ offset_bottom = 59.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 4
-theme = ExtResource("2_6n4td")
+theme = ExtResource("2_6nkao")
 theme_override_font_sizes/font_size = 40
 text = "No"
 

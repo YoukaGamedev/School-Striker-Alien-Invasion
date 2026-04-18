@@ -1,8 +1,8 @@
 [gd_scene load_steps=10 format=3 uid="uid://b5v3r022aajf2"]
 
-[ext_resource type="Theme" uid="uid://cgtl0c18acm0f" path="res://FinalF2.tres" id="1_qtsas"]
+[ext_resource type="Theme" uid="uid://dhjoc1xk35is5" path="res://FinalF2.tres" id="1_qtsas"]
 [ext_resource type="FontFile" uid="uid://b3tckeq5v2f1r" path="res://SuperMario256.ttf" id="2_vpcdb"]
-[ext_resource type="Theme" uid="uid://i0dfgacv2su6" path="res://text.tres" id="3_lep67"]
+[ext_resource type="Theme" uid="uid://dmuxr22yfxrh" path="res://text.tres" id="3_lep67"]
 
 [sub_resource type="GDScript" id="GDScript_gj8p1"]
 script/source = "extends Control
@@ -280,6 +280,30 @@ offset_right = 710.0
 offset_bottom = 72.0
 theme = SubResource("Theme_1cgr5")
 text = "R"
+label_settings = SubResource("LabelSettings_lfeep")
+horizontal_alignment = 1
+
+[node name="Volume6" type="Label" parent="Text"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Pause"
+
+[node name="ColorRect6" type="ColorRect" parent="Text/Volume6"]
+layout_mode = 0
+offset_left = -19.0
+offset_top = -11.0
+offset_right = 722.0
+offset_bottom = 56.0
+color = Color(0, 0, 0, 0.223529)
+
+[node name="Label5" type="Label" parent="Text/Volume6"]
+layout_mode = 0
+offset_left = 570.0
+offset_top = 5.0
+offset_right = 710.0
+offset_bottom = 72.0
+theme = SubResource("Theme_1cgr5")
+text = "ESC"
 label_settings = SubResource("LabelSettings_lfeep")
 horizontal_alignment = 1
 

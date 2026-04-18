@@ -1,7 +1,7 @@
 [gd_scene load_steps=10 format=4 uid="uid://b2cxvggtrb0ij"]
 
-[ext_resource type="Script" path="res://Menu.gd" id="1_rreg6"]
-[ext_resource type="VideoStream" path="res://1menu0001-1299.ogv" id="2_0j78v"]
+[ext_resource type="Script" uid="uid://cbc545pt3vb7" path="res://Menu.gd" id="1_rreg6"]
+[ext_resource type="VideoStream" uid="uid://vlj43qeq1nrf" path="res://1menu0001-1299.ogv" id="2_0j78v"]
 [ext_resource type="PackedScene" uid="uid://ddd31hsarrcsm" path="res://Settings.tscn" id="2_krgg2"]
 [ext_resource type="Theme" uid="uid://dcphnhrxpmjqd" path="res://button4.tres" id="3_mcsxp"]
 [ext_resource type="PackedScene" uid="uid://cgh8wdxdrojf6" path="res://Quit.tscn" id="3_oxwhw"]
@@ -34,9 +34,14 @@ offset_right = 1920.0
 offset_bottom = 1086.0
 scale = Vector2(0.6, 0.6)
 stream = ExtResource("2_0j78v")
-volume_db = -16.0
+volume_db = -15.999993
 autoplay = true
 loop = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(577.482, 213.99998)
+scale = Vector2(0.432914, 0.432914)
+texture = ExtResource("6_8d3nv")
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 layout_mode = 1
@@ -45,23 +50,17 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -95.0
-offset_top = -45.0
-offset_right = 13.0
-offset_bottom = 43.0
+offset_left = -100.089874
+offset_top = -25.0
+offset_right = 0.9550781
+offset_bottom = 23.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2, 2)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-
-[node name="Sprite2D" type="Sprite2D" parent="MarginContainer/VBoxContainer"]
-position = Vector2(38.8601, -38.25)
-scale = Vector2(0.216457, 0.216457)
-texture = ExtResource("6_8d3nv")
+theme_override_constants/separation = 3
 
 [node name="Play" type="Button" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
@@ -97,6 +96,7 @@ layout_mode = 1
 [node name="BS" type="AudioStreamPlayer" parent="."]
 stream = SubResource("AudioStreamMP3_wnryp")
 autoplay = true
+bus = &"Music"
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Options" to="." method="_on_options_pressed"]

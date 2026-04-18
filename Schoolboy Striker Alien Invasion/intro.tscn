@@ -1,6 +1,7 @@
-[gd_scene load_steps=7 format=3 uid="uid://cst275e241jc8"]
+[gd_scene load_steps=8 format=3 uid="uid://cst275e241jc8"]
 
-[ext_resource type="Script" path="res://intro.gd" id="1_maeop"]
+[ext_resource type="Script" uid="uid://b54qf3ori08c5" path="res://intro.gd" id="1_maeop"]
+[ext_resource type="Theme" uid="uid://dmuxr22yfxrh" path="res://text.tres" id="2_7a8ye"]
 [ext_resource type="Texture2D" uid="uid://5xl4qt1m3f6q" path="res://Screenshot 2024-11-01 202512.png" id="2_wvp7b"]
 
 [sub_resource type="Animation" id="Animation_jmecp"]
@@ -52,9 +53,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_pevis"]
 _data = {
-"Fade In": SubResource("Animation_jmecp"),
-"Fade Out": SubResource("Animation_egh02"),
-"RESET": SubResource("Animation_x5mns")
+&"Fade In": SubResource("Animation_jmecp"),
+&"Fade Out": SubResource("Animation_egh02"),
+&"RESET": SubResource("Animation_x5mns")
 }
 
 [node name="Intro" type="Control"]
@@ -75,8 +76,26 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -174.5
+offset_top = 112.5
+offset_right = 201.5
+offset_bottom = 143.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_7a8ye")
+theme_override_font_sizes/font_size = 30
+text = "Team Wortel Sword"
+vertical_alignment = 1
+
 [node name="Screenshot2024-11-01202512" type="Sprite2D" parent="."]
-position = Vector2(588, 321)
+position = Vector2(588, 271)
 texture = ExtResource("2_wvp7b")
 
 [node name="ColorRect2" type="ColorRect" parent="."]
@@ -90,5 +109,5 @@ color = Color(0, 0, 0, 1)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_pevis")
+&"": SubResource("AnimationLibrary_pevis")
 }

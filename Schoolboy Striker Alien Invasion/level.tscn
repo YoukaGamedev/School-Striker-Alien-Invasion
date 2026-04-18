@@ -1,8 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://bxaap6mupi8ux"]
+[gd_scene load_steps=6 format=3 uid="uid://bxaap6mupi8ux"]
 
-[ext_resource type="Script" path="res://levelgame.gd" id="1_hsht1"]
+[ext_resource type="Script" uid="uid://cdvnvcd820lyj" path="res://levelgame.gd" id="1_hsht1"]
 [ext_resource type="Theme" uid="uid://dcphnhrxpmjqd" path="res://button4.tres" id="2_55rmu"]
-[ext_resource type="FontFile" uid="uid://b3tckeq5v2f1r" path="res://SuperMario256.ttf" id="3_diua3"]
+[ext_resource type="Theme" uid="uid://c62dfupf732hw" path="res://minitext.tres" id="3_oi3di"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fc0i7"]
 content_margin_left = 0.0
@@ -10,10 +10,10 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 bg_color = Color(0.338826, 0.258539, 0.00733479, 1)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
 border_color = Color(0.882353, 0.882353, 0.882353, 1)
 corner_radius_top_left = 25
 corner_radius_top_right = 25
@@ -24,19 +24,11 @@ corner_detail = 5
 [sub_resource type="Theme" id="Theme_ngm5a"]
 Panel/styles/panel = SubResource("StyleBoxFlat_fc0i7")
 
-[sub_resource type="LabelSettings" id="LabelSettings_ngw5o"]
-font = ExtResource("3_diua3")
-font_size = 11
-outline_size = 6
-outline_color = Color(0, 0, 0, 1)
-
 [node name="Level" type="Control"]
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
@@ -58,7 +50,7 @@ grow_vertical = 2
 theme = SubResource("Theme_ngm5a")
 
 [node name="Level 1" type="Button" parent="Panel"]
-layout_mode = 2
+layout_mode = 0
 offset_left = 118.0
 offset_top = 106.0
 offset_right = 148.0
@@ -68,7 +60,7 @@ theme = ExtResource("2_55rmu")
 text = "1"
 
 [node name="Level 2" type="Button" parent="Panel"]
-layout_mode = 2
+layout_mode = 0
 offset_left = 262.0
 offset_top = 104.0
 offset_right = 292.0
@@ -78,7 +70,7 @@ theme = ExtResource("2_55rmu")
 text = "2"
 
 [node name="Level 4" type="Button" parent="Panel"]
-layout_mode = 2
+layout_mode = 0
 offset_left = 404.0
 offset_top = 105.0
 offset_right = 434.0
@@ -95,9 +87,27 @@ offset_top = 37.0
 offset_right = 274.0
 offset_bottom = 51.0
 scale = Vector2(3, 3)
+theme = ExtResource("3_oi3di")
 text = "Choose Level"
-label_settings = SubResource("LabelSettings_ngw5o")
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.0
+offset_top = 136.5
+offset_right = 66.0
+offset_bottom = 187.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_55rmu")
+theme_override_font_sizes/font_size = 30
+text = "Back"
 
 [connection signal="pressed" from="Panel/Level 1" to="." method="_on_level_1_pressed"]
 [connection signal="pressed" from="Panel/Level 2" to="." method="_on_level_2_pressed"]
 [connection signal="pressed" from="Panel/Level 4" to="." method="_on_level_4_pressed"]
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

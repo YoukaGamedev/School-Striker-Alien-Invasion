@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://cb56l1v3rwq5y"]
+
+[ext_resource type="Script" uid="uid://dmpnufb3ingy2" path="res://scripts/intros/intro.gd" id="1_fkvtk"]
+[ext_resource type="VideoStream" uid="uid://c1p8ub27v7ujj" path="res://assets/videos/WhatsApp Video 2026-04-17 at 23.22.29.ogv" id="2_qii6j"]
+
+[node name="Intro3" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fkvtk")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("2_qii6j")
+expand = true
